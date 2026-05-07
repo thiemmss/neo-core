@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CoreEvent",
+  "type": "object",
+  "required": ["kind", "occurred_at"],
+  "properties": {
+    "kind": {
+      "oneOf": [
+        { "type": "string", "const": "Tick" },
+        {
+          "type": "object",
+          "required": ["UserInteraction"],
+          "properties": {
+            "UserInteraction": {
+              "type": "object",
+              "required": ["warmth", "intensity"],
+              "properties": {
+                "warmth": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+                "intensity": { "type": "number" }
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["PositiveSignal"],
+          "properties": {
+            "PositiveSignal": {
+              "type": "object",
+              "required": ["strength"],
+              "properties": {
+                "strength": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["NegativeSignal"],
+          "properties": {
+            "NegativeSignal": {
+              "type": "object",
+              "required": ["severity"],
+              "properties": {
+                "severity": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["UncertaintySignal"],
+          "properties": {
+            "UncertaintySignal": {
+              "type": "object",
+              "required": ["ambiguity"],
+              "properties": {
+                "ambiguity": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["MemoryLinked"],
+          "properties": {
+            "MemoryLinked": {
+              "type": "object",
+              "required": ["resonance"],
+              "properties": {
+                "resonance": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["BoundaryPressure"],
+          "properties": {
+            "BoundaryPressure": {
+              "type": "object",
+              "required": ["severity"],
+              "properties": {
+                "severity": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "occurred_at": { "type": "integer", "minimum": 0 }
+  }
+}

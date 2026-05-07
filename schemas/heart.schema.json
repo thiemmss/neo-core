@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Heart",
+  "type": "object",
+  "required": ["energy", "curiosity", "trust", "stress", "comfort", "attachment"],
+  "properties": {
+    "energy": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+    "curiosity": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+    "trust": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+    "stress": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+    "comfort": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+    "attachment": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+  }
+}
+

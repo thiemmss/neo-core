@@ -1,0 +1,11 @@
+[package]
+name = "neo-heart-engine"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+neo-core-contracts = { path = "../neo-core-contracts" }
+
+[dev-dependencies]
+neo-soul-engine = { path = "../neo-soul-engine" }

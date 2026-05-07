@@ -1,0 +1,8 @@
+[package]
+name = "neo-core-contracts"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+

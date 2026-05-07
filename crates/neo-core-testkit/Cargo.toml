@@ -1,0 +1,13 @@
+[package]
+name = "neo-core-testkit"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+neo-core-contracts = { path = "../neo-core-contracts" }
+neo-soul-engine = { path = "../neo-soul-engine" }
+neo-heart-engine = { path = "../neo-heart-engine" }
